@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+  <section id="galeri">
+    <h2>Galeri ANJAS SERVICE</h2>
+
+    <div class="galeri-container">
+
+        <img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80"
+             alt="Mesin cuci">
+
+        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=800&q=80"
+             alt="Peralatan rumah">
+
+    </div>
+  </section>
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ANJAS SERVICE MESIN CUCI</title>
+  <style>
+    .brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.brand-icon {
+    font-size: 42px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.brand-text strong {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.brand-text span {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-top: 3px;
+}
+    .wa-float {
+    position: fixed;
+    width: 58px;
+    height: 58px;
+    right: 20px;
+    bottom: 20px;
+    background-color: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 32px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 999;
+}
+
+.wa-float:hover {
+    transform: scale(1.1);
+}
+    .galeri-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .galeri-container {
+        grid-template-columns: 1fr;
+    }
+}
+    
+    .layanan-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.kartu-layanan {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e5e5e5;
+}
+
+.kartu-layanan:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.ikon {
+    font-size: 40px;
+}
+
+.kartu-layanan h3 {
+    color: #087f5b;
+    margin-bottom: 10px;
+}
+
+.kartu-layanan p {
+    color: #555;
+}
+    nav {
+    background-color: #222;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #20c997;
+}
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f5f7fa;
+        color: #222;
+    }
+
+    header {
+        background-color: #087f5b;
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    main {
+        max-width: 900px;
+        margin: auto;
+        padding: 30px 20px;
+    }
+
+    section {
+        background-color: white;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+        color: #087f5b;
+    }
+
+    button {
+        background-color: #087f5b;
+        color: white;
+        border: none;
+        padding: 14px 25px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #066b4d;
+    }
+
+    li {
+        margin-bottom: 10px;
+    }
+
+    footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+@media (max-width: 600px) {
+
+    .layanan-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+      }
+    .logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 5px 0;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+    .keunggulan-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kartu-keunggulan {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+}
+
+.kartu-keunggulan h3 {
+    color: #087f5b;
+}
+
+@media (max-width: 600px) {
+    .keunggulan-container {
+        grid-template-columns: 1fr;
+    }
+  }
+      </style>
+  
+</head>
+
+<body>
+  <nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#kontak">Kontak</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#keunggulan">Keunggulan</a>
+  </nav>
+
+    <header>
+    <div class="brand">
+    <div class="brand-icon">🔧</div>
+
+    <div class="brand-text">
+        <strong>ANJAS</strong>
+        <span>SERVICE MESIN CUCI</span>
+    </div>
+    </div>
+    <h1>MESIN CUCI</h1>
+    <p>Service • Perbaikan • Perawatan</p>
+    </header>
+
+    <main>
+
+        <section id="beranda">
+    <h2>Service Mesin Cuci Profesional</h2>
+
+            <p>
+                Kami melayani service dan perbaikan mesin cuci
+                dengan cepat dan terpercaya.
+            </p>
+          <a href="https://wa.me/6285928058400?text=Halo%20ANJAS%20SERVICE%2C%20saya%20ingin%20service%20mesin%20cuci." target="_blank">
+    <button>Hubungi Kami</button>
+          </a>
+        </>
+
+        <section>
+            <h2>Layanan Kami</h2>
+
+            <div class="layanan-container">
+
+    <div class="kartu-layanan">
+        <div class="ikon">🔧</div>
+        <h3>Service Mesin Cuci</h3>
+        <p>Menangani berbagai masalah pada mesin cuci.</p>
+    </div>
+
+    <div class="kartu-layanan">
+        <div class="ikon">⚙️</div>
+        <h3>Perbaikan</h3>
+        <p>Memperbaiki mesin cuci yang mengalami kerusakan.</p>
+    </div>
+
+    <div class="kartu-layanan">
+        <div class="ikon">🧹</div>
+        <h3>Perawatan</h3>
+        <p>Membantu menjaga mesin cuci tetap bekerja optimal.</p>
+    </div>
+
+    <div class="kartu-layanan">
+        <div class="ikon">🔍</div>
+        <h3>Cek Kerusakan</h3>
+        <p>Pengecekan untuk mengetahui masalah mesin cuci.</p>
+    </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+      <section id="keunggulan">
+    <h2>Kenapa Memilih ANJAS SERVICE?</h2>
+
+    <div class="keunggulan-container">
+
+        <div class="kartu-keunggulan">
+            <div class="ikon">⚡</div>
+            <h3>Pelayanan Cepat</h3>
+            <p>Kami berusaha memberikan pelayanan dengan cepat dan tepat.</p>
+        </div>
+
+        <div class="kartu-keunggulan">
+            <div class="ikon">🔧</div>
+            <h3>Teknisi Berpengalaman</h3>
+            <p>Menangani berbagai masalah dan kerusakan mesin cuci.</p>
+        </div>
+
+        <div class="kartu-keunggulan">
+            <div class="ikon">🤝</div>
+            <h3>Terpercaya</h3>
+            <p>Mengutamakan pelayanan yang jujur dan profesional.</p>
+        </div>
+
+    </div>
+      </section>
+        <p>© 2026 ANJAS SERVICE MESIN CUCI</p>
+    </footer>
+  <section id="tentang">
+    <h2>Tentang ANJAS SERVICE</h2>
+
+    <p>
+        ANJAS SERVICE MESIN CUCI melayani kebutuhan
+        service, perbaikan, dan perawatan mesin cuci.
+    </p>
+
+    <p>
+        Kami berusaha memberikan pelayanan yang cepat,
+        terpercaya, dan membantu pelanggan mendapatkan
+        solusi terbaik untuk mesin cucinya.
+    </p>
+  </section>
+  <section id="kontak">
+    <h2>Hubungi ANJAS SERVICE</h2>
+
+    <p>
+        Butuh bantuan dengan mesin cuci Anda?
+        Hubungi kami melalui WhatsApp.
+    </p>
+
+    <a href="https://wa.me/6285928058400?text=Halo%20ANJAS%20SERVICE%2C%20saya%20ingin%20service%20mesin%20cuci." target="_blank">
+        <button>Chat WhatsApp</button>
+    </a>
+  </section>
+  <a class="wa-float"
+   href="https://wa.me/628XXXXXXXXXX?text=Halo%20ANJAS%20SERVICE%2C%20saya%20ingin%20service%20mesin%20cuci."
+   target="_blank"
+   aria-label="Hubungi ANJAS SERVICE melalui WhatsApp">
+    <span>☏</span>
+  </a>
+  
+
+</body>
+</html>
